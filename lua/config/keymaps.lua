@@ -70,6 +70,16 @@ vim.keymap.set("n", "<leader>h", function()
     "   <C-s>       Save file",
     "   <C-hjkl>    Move between windows",
     "",
+    " Copilot Chat",
+    "   <Space>aa   Toggle chat panel",
+    "   <Space>aq   Ask about buffer/selection",
+    "   <Space>ae   Explain selection",
+    "   <Space>af   Fix selection",
+    "   <Space>at   Generate tests",
+    "   <Space>ar   Review selection",
+    "   <Space>ap   Pick a prompt",
+    "   <Space>al   Reset conversation",
+    "",
     " (q or <Esc> to close)",
   }
 
